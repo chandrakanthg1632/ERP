@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ERP Suite poster</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1350px; }
+  body {
+    font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+    color: #fff;
+    background:
+      radial-gradient(900px 520px at 50% 62%, rgba(99,102,241,.55), transparent 70%),
+      radial-gradient(600px 400px at 85% 8%, rgba(56,189,248,.22), transparent 70%),
+      radial-gradient(500px 400px at 5% 30%, rgba(167,139,250,.18), transparent 70%),
+      linear-gradient(180deg, #0b1026 0%, #111a3d 55%, #0b1026 100%);
+    overflow: hidden;
+    position: relative;
+  }
+  .dots {
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,.08) 1px, transparent 1.4px);
+    background-size: 26px 26px;
+    mask-image: linear-gradient(180deg, black 0%, transparent 60%);
+  }
+  .wrap { position: relative; height: 100%; padding: 56px 64px 52px; display: flex; flex-direction: column; }
+  .brand { display: flex; align-items: center; justify-content: space-between; }
+  .logo { display: flex; align-items: center; gap: 14px; font-size: 26px; font-weight: 700; letter-spacing: -.01em; }
+  .mark {
+    width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center;
+    background: linear-gradient(135deg, #818cf8, #4f46e5); font-size: 24px; font-weight: 800;
+    box-shadow: 0 8px 24px rgba(79,70,229,.55), inset 0 1px 0 rgba(255,255,255,.35);
+  }
+  .pill {
+    font-size: 15px; font-weight: 600; color: #c7d2fe; padding: 8px 16px; border-radius: 999px;
+    background: rgba(99,102,241,.18); border: 1px solid rgba(165,180,252,.35);
+  }
+  h1 {
+    margin-top: 44px; font-size: 76px; line-height: 1.02; font-weight: 800; letter-spacing: -.035em; text-align: center;
+  }
+  h1 .hl {
+    background: linear-gradient(90deg, #a5b4fc, #7dd3fc 55%, #6ee7b7);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .sub { margin: 20px auto 0; max-width: 820px; text-align: center; font-size: 24px; line-height: 1.45; color: #cbd5e1; }
+  .scene { position: relative; margin: 18px -40px 10px; height: 650px; display: grid; place-items: center; }
+  .scene::before {
+    content: ""; position: absolute; left: 14%; right: 14%; bottom: 40px; height: 110px; border-radius: 50%;
+    background: rgba(2,6,23,.65); filter: blur(30px);
+  }
+  .scene img { position: relative; width: 930px; height: auto; filter: drop-shadow(0 30px 40px rgba(2,6,23,.45)); }
+  .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 10px; margin-top: 4px; }
+  .chip {
+    font-size: 16px; font-weight: 600; color: #e2e8f0; padding: 8px 15px; border-radius: 999px;
+    background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14);
+    display: inline-flex; align-items: center; gap: 8px;
+  }
+  .chip i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+  .bottom { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 32px;
+    padding-top: 28px; border-top: 1px solid rgba(255,255,255,.12); }
+  .points { display: flex; gap: 34px; }
+  .point { font-size: 17px; color: #cbd5e1; line-height: 1.35; }
+  .point b { display: block; color: #fff; font-size: 21px; font-weight: 700; margin-bottom: 2px; }
+  .cta {
+    flex: none; font-size: 22px; font-weight: 700; color: #fff; padding: 18px 30px; border-radius: 14px;
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    box-shadow: 0 12px 30px rgba(79,70,229,.55), inset 0 1px 0 rgba(255,255,255,.3);
+  }
+</style>
+</head>
+<body>
+  <div class="dots"></div>
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo"><span class="mark">E</span>ERP Suite</div>
+      <span class="pill">All-in-one business management</span>
+    </div>
+
+    <h1>Run your whole business<br>from <span class="hl">one place.</span></h1>
+    <p class="sub">Sales, CRM, purchasing, inventory, manufacturing, finance, HR and projects, connected in one simple system.</p>
+
+    <div class="scene"><img src="scene-clip.png" alt=""></div>
+
+    <div class="chips">
+      <span class="chip"><i style="background:#818cf8"></i>Sales</span>
+      <span class="chip"><i style="background:#2dd4bf"></i>CRM</span>
+      <span class="chip"><i style="background:#34d399"></i>Purchasing</span>
+      <span class="chip"><i style="background:#38bdf8"></i>Inventory</span>
+      <span class="chip"><i style="background:#60a5fa"></i>Warehouse</span>
+      <span class="chip"><i style="background:#fb923c"></i>Manufacturing</span>
+      <span class="chip"><i style="background:#facc15"></i>Finance</span>
+      <span class="chip"><i style="background:#7dd3fc"></i>HR &amp; Payroll</span>
+      <span class="chip"><i style="background:#fcd34d"></i>Projects</span>
+      <span class="chip"><i style="background:#fb7185"></i>Reports</span>
+      <span class="chip"><i style="background:#a5b4fc"></i>Settings &amp; Users</span>
+    </div>
+
+    <div class="bottom">
+      <div class="points">
+        <div class="point"><b>Everything connected</b>Orders update stock,<br>stock feeds finance.</div>
+        <div class="point"><b>See it all at once</b>Live dashboard and<br>one-click reports.</div>
+        <div class="point"><b>Ready to use</b>Clear screens your<br>team learns fast.</div>
+      </div>
+      <div class="cta">Get started today →</div>
+    </div>
+  </div>
+</body>
+</html>
